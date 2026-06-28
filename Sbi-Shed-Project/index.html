@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SBI Shed Live Position Board</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="top-header">
+
+    <h1>SBI SHED LIVE POSITION BOARD</h1>
+
+    <div class="header-info">
+
+        <div class="left-info">
+
+            <div>
+                <strong>Last Updated :</strong>
+                <span id="lastUpdated">--</span>
+            </div>
+
+            <div>
+                <strong>Updated By :</strong>
+                <span id="updatedBy">--</span>
+            </div>
+
+            <div>
+                <strong>Total Locos :</strong>
+                <span id="totalLocos">0</span>
+            </div>
+
+        </div>
+
+        <div class="right-info">
+
+            <input
+    type="text"
+    id="searchBox"
+    placeholder="Search Loco No">
+
+<button id="pdfBtn">
+    Export PDF
+</button>
+
+<button id="adminLoginBtn">
+    Admin Login
+</button>
+
+        </div>
+        <div id="loginPanel" class="login-panel">
+
+    <input
+        type="text"
+        id="adminUser"
+        placeholder="Username">
+
+    <input
+        type="password"
+        id="adminPass"
+        placeholder="Password">
+
+    <button id="loginSubmit">
+        Login
+    </button>
+    </div>
+
+   <div id="adminPanel" class="admin-panel">
+
+    <label><strong>Position</strong></label>
+
+    <select id="positionSelect"></select>
+
+    <table id="entryTable" class="entry-table">
+
+        <thead>
+
+            <tr>
+
+                <th>Loco No</th>
+                <th>Type</th>
+                <th>Status</th>
+                <th></th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+        </tbody>
+
+    </table>
+
+    <button id="addRowBtn">
+        + Add Row
+    </button>
+
+   <button id="saveAllBtn">
+    Save All
+</button>
+
+</div>
+
+</div>
+
+    </div>
+
+</div>
+
+<div id="board"></div>
+
+
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="supabase.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+</html>
